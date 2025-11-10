@@ -1,0 +1,38 @@
+{
+    "model_type": "XGBoost",
+    "training_date": "2025-10-05 00:17:37",
+    "dataset_size": {
+        "train": 119988,
+        "test": 29998
+    },
+    "performance": {
+        "auc_roc": 0.8696625082526421,
+        "accuracy": 0.8132208813920928,
+        "recall_class_1": 0.7675810473815461,
+        "precision_class_1": 0.2305272618334332
+    },
+    "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "scale_pos_weight": 13.961097256857855
+    },
+    "features": [
+        "RevolvingUtilizationOfUnsecuredLines",
+        "age",
+        "NumberOfTime30-59DaysPastDueNotWorse",
+        "DebtRatio",
+        "MonthlyIncome",
+        "NumberOfOpenCreditLinesAndLoans",
+        "NumberOfTimes90DaysLate",
+        "NumberRealEstateLoansOrLines",
+        "NumberOfTime60-89DaysPastDueNotWorse",
+        "NumberOfDependents",
+        "TotalLatePayments",
+        "IncomePerPerson",
+        "HasLatePayments",
+        "Age_Adulte",
+        "Age_Senior"
+    ],
+    "n_features": 15
+}

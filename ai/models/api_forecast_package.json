@@ -1,0 +1,88 @@
+{
+  "model_info": {
+    "name": "SARIMA",
+    "version": "1.0",
+    "trained_on": "2025-10-11",
+    "configuration": "(1, 1, 1)x(1, 1, 1, 12)",
+    "performance": {
+      "mape_percentage": 7.19,
+      "rmse": 3323.03,
+      "mae": 2842.67,
+      "quality": "Excellent"
+    }
+  },
+  "training_data": {
+    "total_months": 139,
+    "period": "2007-06 to 2018-12",
+    "last_value": 40134,
+    "mean_value": 16263,
+    "std_value": 16988
+  },
+  "forecasts": [
+    {
+      "date": "2019-01-01",
+      "month": "January 2019",
+      "predicted_loans": 40252,
+      "lower_bound_95": 25217,
+      "upper_bound_95": 55287,
+      "confidence_range": 30070
+    },
+    {
+      "date": "2019-02-01",
+      "month": "February 2019",
+      "predicted_loans": 39236,
+      "lower_bound_95": 23955,
+      "upper_bound_95": 54517,
+      "confidence_range": 30562
+    },
+    {
+      "date": "2019-03-01",
+      "month": "March 2019",
+      "predicted_loans": 42689,
+      "lower_bound_95": 26654,
+      "upper_bound_95": 58724,
+      "confidence_range": 32070
+    },
+    {
+      "date": "2019-04-01",
+      "month": "April 2019",
+      "predicted_loans": 40688,
+      "lower_bound_95": 24037,
+      "upper_bound_95": 57338,
+      "confidence_range": 33301
+    },
+    {
+      "date": "2019-05-01",
+      "month": "May 2019",
+      "predicted_loans": 41075,
+      "lower_bound_95": 23814,
+      "upper_bound_95": 58336,
+      "confidence_range": 34522
+    },
+    {
+      "date": "2019-06-01",
+      "month": "June 2019",
+      "predicted_loans": 41270,
+      "lower_bound_95": 23424,
+      "upper_bound_95": 59117,
+      "confidence_range": 35693
+    }
+  ],
+  "seasonal_pattern": {
+    "best_month": "March",
+    "best_month_boost": 13.566501704147749,
+    "worst_month": "September",
+    "worst_month_drop": -14.54483373543095
+  },
+  "recommendations": {
+    "optimal_forecast_horizon": "3-6 months",
+    "confidence_level": "95%",
+    "update_frequency": "monthly",
+    "best_performing_months": [
+      "March"
+    ],
+    "challenging_months": [
+      "September"
+    ]
+  }
+}

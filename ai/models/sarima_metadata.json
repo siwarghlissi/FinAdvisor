@@ -1,0 +1,54 @@
+{
+  "config": {
+    "order": [
+      1,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      1,
+      1,
+      1,
+      12
+    ],
+    "model_type": "SARIMA"
+  },
+  "performance": {
+    "test_mape": 7.188006613865363,
+    "test_rmse": 3323.029511709685,
+    "test_mae": 2842.6699724097452
+  },
+  "context": {
+    "last_training_date": "2018-12-01T00:00:00",
+    "last_value": 40134,
+    "historical_mean": 16263.79856115108,
+    "historical_std": 16988.57713253567,
+    "historical_min": 24,
+    "historical_max": 61992,
+    "total_months_trained": 139
+  },
+  "seasonality": {
+    "pattern": {
+      "best_month": "March",
+      "best_month_boost": 13.566501704147749,
+      "worst_month": "September",
+      "worst_month_drop": -14.54483373543095
+    },
+    "decomposition_available": true
+  },
+  "metadata": {
+    "trained_on": "2025-10-11T23:33:43.605468",
+    "version": "1.0.0",
+    "framework": "statsmodels",
+    "python_version": "3.x",
+    "author": "FinAdvisor Team",
+    "status": "production-ready"
+  },
+  "usage_recommendations": {
+    "optimal_forecast_horizon": "3-6 months",
+    "maximum_forecast_horizon": "12 months",
+    "recommended_update_frequency": "monthly",
+    "confidence_level": 0.95,
+    "performance_threshold_mape": 15.0
+  }
+}
